@@ -16,7 +16,7 @@ Absturz bei D3D11-Wasserreflexionen behoben. [Änderungen und Prüfstand](docs/r
 
 | Core | Enhanced |
 | --- | --- |
-| [0.2.0-alpha.51](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.124](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
+| [0.2.0-alpha.51](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.125](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
 | Gemeinsame Technik und ausgewählter Komfort | Core plus zusätzliche Forge-Funktionen |
 
 Getrennte Installationen und Updatekanäle; eine gemeinsame Core-Implementierung.
