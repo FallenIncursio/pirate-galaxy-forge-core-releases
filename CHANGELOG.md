@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.52](docs/releases/0.2.0-alpha.52.md) | Zweiter Downloadserver und Versionswahl beim Start |
 | [0.2.0-alpha.51](docs/releases/0.2.0-alpha.51.md) | Absturz bei D3D11-Wasserreflexionen behoben |
 | [0.2.0-alpha.50](docs/releases/0.2.0-alpha.50.md) | CQ-Fensterwechsel und Fehlerdiagnose |
 | [0.2.0-alpha.49](docs/releases/0.2.0-alpha.49.md) | Automatische Bereinigung alter Installationen |

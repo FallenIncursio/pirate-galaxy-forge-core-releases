@@ -2,21 +2,21 @@
 
 Inoffizieller 64-Bit-Communityclient für Pirate Galaxy.
 
-**[Windows-Installer herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases/releases/download/v0.2.0-alpha.51/PirateGalaxyForgeCore-0.2.0-alpha.51-Setup.exe)** · **0.2.0-alpha.51**
+**[Windows-Installer herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases/releases/download/v0.2.0-alpha.52/PirateGalaxyForgeCore-0.2.0-alpha.52-Setup.exe)** · **0.2.0-alpha.52**
 
 Gemeinsame 64-Bit-Technik, allgemeine Korrekturen und begrenzter Komfort. Die Originalhilfe bleibt erhalten; zusätzliche Optionen stehen in den Spieleinstellungen.
 
 [Installation](docs/user/INSTALLATION.md) · [Funktionen und 32-Bit-Vergleich](docs/user/FUNKTIONEN.md) · [Bedienung](docs/user/HILFE.md) · [Diagnose](docs/user/DIAGNOSE.md) · [Quellen](docs/sources/QUELLEN.md)
 
-## Neu in 0.2.0-alpha.51
+## Neu in 0.2.0-alpha.52
 
-Absturz bei D3D11-Wasserreflexionen behoben. [Änderungen und Prüfstand](docs/releases/0.2.0-alpha.51.md) · [Alle Versionen](CHANGELOG.md).
+Zweiter Downloadserver und Versionswahl beim Start. [Änderungen und Prüfstand](docs/releases/0.2.0-alpha.52.md) · [Alle Versionen](CHANGELOG.md).
 
 ## Core und Enhanced
 
 | Core | Enhanced |
 | --- | --- |
-| [0.2.0-alpha.51](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.125](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
+| [0.2.0-alpha.52](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.125](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
 | Gemeinsame Technik und ausgewählter Komfort | Core plus zusätzliche Forge-Funktionen |
 
 Getrennte Installationen und Updatekanäle; eine gemeinsame Core-Implementierung.
