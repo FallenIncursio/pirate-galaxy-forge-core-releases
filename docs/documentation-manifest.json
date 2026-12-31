@@ -96,7 +96,8 @@
     "docs/user/DIAGNOSE.md": "501502340d803435a9b50ab7653a1d04c7303bd2014a51eee1b0ce7d273553e0",
     "docs/user/FUNKTIONEN.md": "d711818faea6ddf49f6d49b4f817830ef67059fb21fd476c3c6593c996acf9dc",
     "docs/user/HILFE.md": "b964f423558abd435c547a6825551884173703f52f7706b4d60c12a2a85264af",
-    "docs/user/INSTALLATION.md": "ece7ccf3a9bc196b49d5af63aa0f310ce638f80110b87c9935303edb3b13573f"
+    "docs/user/INSTALLATION.md": "ece7ccf3a9bc196b49d5af63aa0f310ce638f80110b87c9935303edb3b13573f",
+    "docs/releases/0.2.0-alpha.52.md": "f0cef1418ae4600bcd8fff935b7bcdf349205c66313bdaed1c0d18d912ea213b"
   },
   "game_build": "1002133",
   "legacy_snapshot_commit": "a2fe8aa69d62c1d0f79aa47052d4977a3da48982",
