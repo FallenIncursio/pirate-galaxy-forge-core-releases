@@ -16,7 +16,7 @@ Zweiter Downloadserver und Versionswahl beim Start. [Änderungen und Prüfstand]
 
 | Core | Enhanced |
 | --- | --- |
-| [0.2.0-alpha.52](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.125](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
+| [0.2.0-alpha.52](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.126](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
 | Gemeinsame Technik und ausgewählter Komfort | Core plus zusätzliche Forge-Funktionen |
 
 Getrennte Installationen und Updatekanäle; eine gemeinsame Core-Implementierung.
