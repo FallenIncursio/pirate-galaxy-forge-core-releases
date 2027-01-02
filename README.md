@@ -16,7 +16,7 @@ Startfehler 403, Diagnose und Wiederherstellung. [Änderungen und Prüfstand](do
 
 | Core | Enhanced |
 | --- | --- |
-| [0.2.0-alpha.53](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.128](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
+| [0.2.0-alpha.53](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.129](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
 | Gemeinsame Technik und ausgewählter Komfort | Core plus zusätzliche Forge-Funktionen |
 
 Getrennte Installationen und Updatekanäle; eine gemeinsame Core-Implementierung.
