@@ -2,14 +2,14 @@
 
 [Übersicht und Download](../../README.md) · [Diagnose](DIAGNOSE.md) · [Bedienung](HILFE.md)
 
-**Pirate Galaxy Forge Core 0.2.0-alpha.52 · Spielversion 1002133**
+**Pirate Galaxy Forge Core 0.2.0-alpha.53 · Spielversion 1002133**
 
 ## Installieren
 
 Voraussetzungen: Windows 10/11 x64, .NET Framework 4.8 und Internetzugang.
 Die passende Java-Laufzeit lädt der Starter selbst.
 
-1. Den [Windows-Installer](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases/releases/download/v0.2.0-alpha.52/PirateGalaxyForgeCore-0.2.0-alpha.52-Setup.exe) herunterladen und ausführen.
+1. Den [Windows-Installer](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases/releases/download/v0.2.0-alpha.53/PirateGalaxyForgeCore-0.2.0-alpha.53-Setup.exe) herunterladen und ausführen.
 2. Forge über die angelegte Verknüpfung starten. Der vorgeschlagene Installationsort genügt.
 3. Der Starter lädt die geprüfte Spielbasis, Laufzeit und Forge-Dateien. Anschließend im Spiel anmelden.
 
@@ -28,6 +28,14 @@ Bei einer vorhandenen, vollständig geprüften und kompatiblen Installation ist
 **Update später – vorhandene Version starten** möglich. Eine alte oder beschädigte
 Spielbasis wird dadurch nicht freigegeben. Falls ein alter Starter nicht aktualisiert,
 das aktuelle Setup über dieselbe Edition installieren.
+
+Nach zwei Spielabbrüchen vor der Anmeldung oder beim Setup mit vorhandener
+Installation öffnet sich die Versionswahl. Du kannst sie auch beim Start mit
+gedrückter Umschalttaste öffnen. **Nach Updates suchen und starten** prüft
+den Kanal und installiert ein verfügbares Update. **Liste aktualisieren** zeigt
+das geprüfte Angebot und die Vorgänger an. Ohne neues Update nach zwei Abbrüchen
+entscheidest du selbst, ob du die installierte Version einmal oder einen
+freigegebenen Vorgänger startest.
 
 ## Profile und Editionen
 
@@ -55,13 +63,15 @@ Bei einem unterbrochenen Update zunächst **Update erneut versuchen** oder
 **Diagnose öffnen** verwenden. Cachedateien und Profile müssen nicht auf Verdacht gelöscht werden.
 Ein unerwartetes Spielende ist kein automatischer Versionswechsel.
 
-Die Deinstallation entfernt Starter und Verknüpfungen; lokale Spielkopien und Profile
-bleiben erhalten. Ein geprüfter Rollback bewahrt den jüngsten Profilstand und die
+Die Deinstallation entfernt Starter und Verknüpfungen. Der Datenordner mit den
+lokalen Spielkopien, Profilen und Startversuchen bleibt erhalten. Deshalb kann
+die Versionswahl nach einer Neuinstallation wieder erscheinen. Ein geprüfter
+Rollback bewahrt den jüngsten Profilstand und die
 höchste bereits gesehene Updatesequenz.
 
 ## Prüfsummen und Plattformen
 
-[Release und Prüfsummen](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases/releases/tag/v0.2.0-alpha.52) · [Bibliotheksquellen](../sources/QUELLEN.md)
+[Release und Prüfsummen](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases/releases/tag/v0.2.0-alpha.53) · [Bibliotheksquellen](../sources/QUELLEN.md)
 
 Die RSA-Signatur des Update-Manifests ist verpflichtend. Die zusätzliche
 Windows-Signatur (Authenticode) hängt vom Build ab. Unter **Eigenschaften →

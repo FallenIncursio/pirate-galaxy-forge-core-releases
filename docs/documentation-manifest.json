@@ -2,10 +2,10 @@
   "edition": "core",
   "files": {
     ".gitattributes": "514051d98e9e983969d595584d352c4a1e9d207dc6497f4f3637a0be9716bdfa",
-    "CHANGELOG.md": "ee9a214cdbd7b2affeae0d04c0be28db30c2c8091654bb472198ad71bb2b661d",
+    "CHANGELOG.md": "1b024f4eafbd542702a6a3515470b4edf851e82e4beb5e127856fb55f8ea1b6e",
     "FEATURES.md": "a4685dcd850038bf3a6b74fa62339288d356133c6fd6e2ee77c4e8ba3d2b6714",
     "INSTALLER-UPDATER.md": "b04dbf2cf57cea06fcec383cf442027899bd5ddfe71d4a6696a2dc671ebf8ddb",
-    "README.md": "919767bfe99b8202065fa3deb90034f085531ac42b1702bbad902bc184c58fc1",
+    "README.md": "b5c9719dcdd0a4374c67d7a277ae0a7687497d3628ab8dd39a8a25ba6282405c",
     "docs/archive/README.md": "d42a7b33be3b8569fa994fd4bf40d7e5a2688a32890c24fa674bdf6cc0bbb9d3",
     "docs/archive/overview/FEATURES.md": "0f1086283b1d59b182bdcd57fee9f97f338559bd5d61d6e0ac85f5a4ae725e5b",
     "docs/archive/overview/GAME-BASIS-1002133.md": "495db2803f92b24371a762aa11380259b56ded53843533cf13f4a664deebe61e",
@@ -88,22 +88,22 @@
     "docs/releases/0.2.0-alpha.5.md": "4a01241261c29b9e54819337ccdde82142049313eb8c98bcc3d09c0caf276d04",
     "docs/releases/0.2.0-alpha.50.md": "fb3389ca9bbbdb9a0f993b1db61f47af8a41a338b567e7f42fad290b5d3e5632",
     "docs/releases/0.2.0-alpha.51.md": "ccc9f840f174ce29b3f0b5f0bd11e08edf795d10d0585787c48392fddabb40bf",
-    "docs/releases/0.2.0-alpha.52.md": "d682a6cece15d7a4eb745986af719f4bf5fa7f0010df1011d1acd391e342fc05",
+    "docs/releases/0.2.0-alpha.52.md": "f13272b5b85db1d426f6ab38db5ead44d998bc5dd9218ab8c83dae38a102ee03",
+    "docs/releases/0.2.0-alpha.53.md": "a283bbc21d5399f424ee905ed8b52ab55d887aac9fcfcac829940d5b81ab77be",
     "docs/releases/0.2.0-alpha.6.md": "7480cf9cf2705bd10c61d9222fbc592dbe2b034e17312f38e233fda2c64ac917",
     "docs/releases/0.2.0-alpha.7.md": "9f7efc8d1fb5791781e18df503c12f931fe2af62b652f0bd5eef7501208c6a77",
     "docs/releases/0.2.0-alpha.9.md": "a28340a61af999f54fed8e3dd3a36a92c23a68ae831e2168badcecf0b3fc08b1",
-    "docs/sources/QUELLEN.md": "95759d558175e4de70892510e03df6a7ab2ec8afa66e1ad1f56d4d60f5ef1138",
+    "docs/sources/QUELLEN.md": "e52aabfcd4fed93b2f6a3e2709b6e02a948563fcbff51aa418c8319790da08d9",
     "docs/user/DATENSCHUTZ.md": "d92310a5783ac95272efa0b79d827ded4c39db55bff5282852fa67053ca1837d",
     "docs/user/DIAGNOSE.md": "501502340d803435a9b50ab7653a1d04c7303bd2014a51eee1b0ce7d273553e0",
-    "docs/user/FUNKTIONEN.md": "e4ccb6386d783eb8c14e6cef8856eafc347db1885c1a74fd6c39ef684019c9ed",
+    "docs/user/FUNKTIONEN.md": "fb22533a472efc8bac320dae853dcec8006f84cb8f931ebfe4a47c1380d294fd",
     "docs/user/HILFE.md": "b964f423558abd435c547a6825551884173703f52f7706b4d60c12a2a85264af",
-    "docs/user/INSTALLATION.md": "5c4b2d35416c9ea9636da9734570cbbe623aa0b8d8f394a0d2b1667295203f9d",
-    "docs/releases/0.2.0-alpha.53.md": "b56640b303bd62f5bced80d706553b7103f2b2ff24c7ea05b2fbd2c4338cb1e7"
+    "docs/user/INSTALLATION.md": "bf78dee638519b51b59d04ae60f8b0e4043af057b32a881ae63999bc128c7d06"
   },
   "game_build": "1002133",
   "legacy_snapshot_commit": "a2fe8aa69d62c1d0f79aa47052d4977a3da48982",
-  "local_links_checked": 673,
+  "local_links_checked": 676,
   "published": true,
   "schema": 1,
-  "version": "0.2.0-alpha.52"
+  "version": "0.2.0-alpha.53"
 }
